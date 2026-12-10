@@ -27,8 +27,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/libkdegames-26.08.3.tar.xz",
-                    "sha256": "a543fe657621366b4cd9da7cba56a1844f66f8c9cc9fb616f08f0c5513f33d1a",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/libkdegames-26.12.0.tar.xz",
+                    "sha256": "2fefe7ff28c42e7fe0a68053c3a997d659e89c668e086e928a0cec6db8f707a6",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
@@ -44,8 +44,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/kgoldrunner-26.08.3.tar.xz",
-                    "sha256": "87d9a0fb9b71af64acbe5e09c6147cd7990c1ea0b0ecc91a9d16070431dd9a73",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/kgoldrunner-26.12.0.tar.xz",
+                    "sha256": "6cd3d88fddc5ae6fa9fd51e956b475bf32f5a59b633fddba6429be020d243901",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
